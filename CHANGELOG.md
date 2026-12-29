@@ -2,6 +2,14 @@
 
 ## 0.20.0
 
+* Versions:
+  * `Kotlin`: `2.5.0`
+  * `Coroutines`: `1.11.0`
+  * `Serialization`: `1.13.0`
+  * `Ktor`: `3.6.2`
+  * `MicroUtils`: `0.34.0`
+  * `NMCP`: `1.6.2`
+
 ## 0.19.1
 
 * Versions:
